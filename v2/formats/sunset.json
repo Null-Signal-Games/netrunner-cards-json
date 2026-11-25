@@ -1,0 +1,13 @@
+{
+  "id": "sunset",
+  "name": "Sunset",
+  "snapshots": [
+    {
+      "active": true,
+      "card_pool_id": "rotation_2023",
+      "date_start": "2023-09-21",
+      "id": "sunset_01",
+      "restriction_id": "sunset_ban_list_24_01"
+    }
+  ]
+}
