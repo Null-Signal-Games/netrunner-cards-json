@@ -429,9 +429,10 @@ describe('Printings v1/v2 equality', () => {
 });
 
 describe('MWLs v1/v2', () => {
-	const standardRestrictions = getRestrictionsV2Json()['standard'];
+	const restrictionsV2 = getRestrictionsV2Json();
+	const mwlRestrictions = [...restrictionsV2['standard'], ...restrictionsV2['sunset']];
 	const mwls = getMwlJson();
-	const pairs = mwls.map((mwl) => [mwl, standardRestrictions.find((r) => r.name == mwl.name)]);
+	const pairs = mwls.map((mwl) => [mwl, mwlRestrictions.find((r) => r.name == mwl.name)]);
 
 	const printings = getPrintingsV2Json();
 	const printingsById = new Map<string, any>();
@@ -501,12 +502,12 @@ describe('MWLs v1/v2', () => {
 			.flat();
 	}
 
-	it('has correct number of standard lists', () => {
-		expect(mwls).to.have.lengthOf(standardRestrictions.length);
+	it('has correct number of mwl restrictions', () => {
+		expect(mwls).to.have.lengthOf(mwlRestrictions.length);
 	});
 
 	it('has matching names', () => {
-		expect(mwls.map((m) => m.name)).to.have.members(standardRestrictions.map((r) => r.name));
+		expect(mwls.map((m) => m.name)).to.have.members(mwlRestrictions.map((r) => r.name));
 	});
 
 	it('has matching banned cards', () => {
