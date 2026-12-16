@@ -201,5 +201,12 @@
     "name": "Vantage Point",
     "position": 35,
     "released_by": "null_signal_games"
+  },
+  {
+    "id": "river",
+    "legacy_code": "river",
+    "name": "River",
+    "position": 36,
+    "released_by": "null_signal_games"
   }
 ]

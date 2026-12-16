@@ -823,5 +823,16 @@
     "position": 1,
     "released_by": "null_signal_games",
     "size": 66
+  },
+  {
+    "card_cycle_id": "river",
+    "card_set_type_id": "data_pack",
+    "date_release": "2027-01-21",
+    "id": "ante_up",
+    "legacy_code": "au",
+    "name": "Ante Up",
+    "position": 1,
+    "released_by": "null_signal_games",
+    "size": 77
   }
 ]

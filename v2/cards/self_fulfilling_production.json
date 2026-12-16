@@ -1,0 +1,16 @@
+{
+  "advancement_requirement": 3,
+  "agenda_points": 1,
+  "card_type_id": "agenda",
+  "deck_limit": 3,
+  "designed_by": "null_signal_games",
+  "faction_id": "jinteki",
+  "id": "self_fulfilling_production",
+  "is_unique": false,
+  "side_id": "corp",
+  "stripped_text": "You can include this agenda in {HB} decks as a 1-influence card. Once per turn -> click, 1 credit: Gain click. You may reveal 1 installed copy of Self-Fulfilling Production and place 3 advancement counters on it. The Corp can use this ability even if this agenda is in the Runner's score area.",
+  "stripped_title": "Self-Fulfilling Production",
+  "subtypes": ["synergy", "initiative"],
+  "text": "You can include this agenda in {HB} decks as a 1-influence card.\nOnce per turn → [click], <strong>1[credit]:</strong> Gain [click]. You may reveal 1 installed copy of Self-Fulfilling Production and place 3 advancement counters on it. The Corp can use this ability even if this agenda is in the Runner’s score area.",
+  "title": "Self-Fulfilling Production"
+}

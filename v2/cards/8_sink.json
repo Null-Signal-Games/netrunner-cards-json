@@ -1,0 +1,16 @@
+{
+  "card_type_id": "hardware",
+  "cost": 1,
+  "deck_limit": 3,
+  "designed_by": "null_signal_games",
+  "faction_id": "criminal",
+  "id": "8_sink",
+  "influence_cost": 2,
+  "is_unique": true,
+  "side_id": "runner",
+  "stripped_text": "Once per turn -> When a run begins, you may choose barrier, code gate, or sentry. If you do, the first time a piece of ice is rezzed during that run, if it has the chosen subtype, gain 3 credits.",
+  "stripped_title": "8-Sink",
+  "subtypes": ["chip"],
+  "text": "Once per turn → When a run begins, you may choose <strong>barrier</strong>, <strong>code gate</strong>, or <strong>sentry</strong>. If you do, the first time a piece of ice is rezzed during that run, if it has the chosen subtype, gain 3[credit].",
+  "title": "8-Sink"
+}
