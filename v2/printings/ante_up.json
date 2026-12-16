@@ -1,0 +1,52 @@
+[
+  {
+    "card_id": "8_sink",
+    "card_set_id": "ante_up",
+    "flavor": "“Least reliable piece of *%^_@. I never run without it.” —“G0ph3r” OʼRyan",
+    "id": "37016",
+    "illustrator": "Oliver Morit",
+    "position": 16,
+    "quantity": 3,
+    "released_by": "null_signal_games"
+  },
+  {
+    "card_id": "flechettes",
+    "card_set_id": "ante_up",
+    "flavor": "Trebles to startle, doubles to harm.",
+    "id": "37022",
+    "illustrator": "Ed Mattinian",
+    "position": 22,
+    "quantity": 3,
+    "released_by": "null_signal_games"
+  },
+  {
+    "card_id": "bandelier_grid",
+    "card_set_id": "ante_up",
+    "flavor": "Humanity’s history. Our future.",
+    "id": "37048",
+    "illustrator": "Emilio Rodríguez",
+    "position": 48,
+    "quantity": 3,
+    "released_by": "null_signal_games"
+  },
+  {
+    "card_id": "self_fulfilling_production",
+    "card_set_id": "ante_up",
+    "flavor": "“Once artificial labor could replicate itself, the only thing humanity could compete on was cost.”",
+    "id": "37051",
+    "illustrator": "Surya Prasetya",
+    "position": 51,
+    "quantity": 3,
+    "released_by": "null_signal_games"
+  },
+  {
+    "card_id": "colorado_watershed_grid",
+    "card_set_id": "ante_up",
+    "flavor": "“The only thing that flows uphill naturally is wealth.”\n—Kathleen Case, CFO, Black Snake Resources",
+    "id": "37075",
+    "illustrator": "Kira L. Nguyen",
+    "position": 75,
+    "quantity": 3,
+    "released_by": "null_signal_games"
+  }
+]

@@ -27,6 +27,15 @@
     "size": 20
   },
   {
+    "code": "au",
+    "cycle_code": "river",
+    "date_release": "2027-01-21",
+    "ffg_id": null,
+    "name": "Ante Up",
+    "position": 1,
+    "size": 77
+  },
+  {
     "code": "baw",
     "cycle_code": "red-sand",
     "date_release": "2017-06-22",

@@ -1,0 +1,18 @@
+{
+  "card_type_id": "program",
+  "cost": 1,
+  "deck_limit": 3,
+  "designed_by": "null_signal_games",
+  "faction_id": "criminal",
+  "id": "flechettes",
+  "influence_cost": 2,
+  "is_unique": false,
+  "memory_cost": 1,
+  "side_id": "runner",
+  "strength": 3,
+  "stripped_text": "Interface -> 1 credit: Break 1 code gate subroutine. When this run ends, add this program to your grip. 1 credit: +1 strength.",
+  "stripped_title": "Flechettes",
+  "subtypes": ["icebreaker", "decoder", "weapon"],
+  "text": "Interface → <strong>1[credit]:</strong> Break 1 <strong>code gate</strong> subroutine. When this run ends, add this program to your grip.\n<strong>1[credit]:</strong> +1 strength.",
+  "title": "Flechettes"
+}
