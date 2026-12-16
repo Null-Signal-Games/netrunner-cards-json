@@ -37,6 +37,12 @@
       "card_pool_id": "startup_liberation",
       "date_start": "2024-03-30",
       "id": "startup_6",
+      "restriction_id": "startup_ban_list_24_01"
+    },
+    {
+      "card_pool_id": "startup_liberation",
+      "date_start": "2024-09-20",
+      "id": "startup_6_b",
       "restriction_id": "startup_ban_list_24_09"
     },
     {
